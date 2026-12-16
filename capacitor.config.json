@@ -1,0 +1,9 @@
+{
+  "appId": "com.managerpaul.theapexvault",
+  "appName": "The Apex Vault",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
