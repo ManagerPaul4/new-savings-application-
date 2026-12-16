@@ -29,12 +29,12 @@ jobs:
           java-version: '21'
       - name: Install dependencies
         run: npm install
+      - name: Add Android platform
+        run: npx cap add android
       - name: Prepare web application
         run: |
           mkdir -p www
           cp index.html manifest.webmanifest icon.svg www/
-      - name: Add Android platform
-        run: npx cap add android
       - name: Sync application
         run: npx cap sync android
       - name: Build installable debug APK
