@@ -101,5 +101,3 @@ document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>{document.quer
 db.auth.onAuthStateChange(async(event,session)=>{if(event==="SIGNED_IN"&&session&&!profile){try{await loadApp();}catch(e){message("authMessage",e.message,"error");}}if(event==="SIGNED_OUT"){showAuth();}});
 (async()=>{const {data:{session}}=await db.auth.getSession();if(session){try{await loadApp();}catch(e){showAuth();message("authMessage",e.message,"error");}}})();
 </script></body></html>
-document.addEventListener("visibilitychange",()=>{if(!document.hidden)updateTimeGreeting();});
-setInterval(updateTimeGreeting,60000);
