@@ -21,3 +21,6 @@ This frontend currently targets the Supabase project configured in `index.html`.
 
 ## Financial treatment
 Savings balance = deposits − withdrawals. Outstanding loan principal = loan principal issued − principal repayments. Loan interest is recorded separately on the loan register; it is not automatically added to the savings balance.
+
+
+Latest maintenance update: removed stray JavaScript text from the bottom of the app page and rebuilt the Android package from the corrected web app.
